@@ -7,7 +7,7 @@ This repository holds the full source code of the app, so anyone can check what 
 
 ## Download
 
-Get the latest Android APK from [Releases](https://github.com/projectxcel/androidwallet/releases).
+Get the latest Android APK from [Releases](https://github.com/projectxcl/androidwallet/releases).
 The app is not on Google Play yet, so Android will ask you to allow installing apps from your browser or file manager.
 
 An iPhone version is planned.
